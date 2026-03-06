@@ -26,9 +26,9 @@ function HomeScreen({ navigation }) {
         Minimal repro for focus/blur issues. Each route has an autofocused input.
       </Text>
       <Text style={styles.versions}>
-        @react-navigation/native: 7.1.10{'\n'}
-        @react-navigation/native-stack: 7.3.14{'\n'}
-        @react-navigation/stack: 7.3.3
+        @react-navigation/native: 7.1.33{'\n'}
+        @react-navigation/native-stack: 7.14.2{'\n'}
+        @react-navigation/stack: 7.7.2
       </Text>
       <View style={styles.linkGroup}>
         <Pressable
